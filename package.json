@@ -1,0 +1,55 @@
+{
+  "name": "sunrise-sunset-solar-ephemeris-mcp",
+  "version": "1.0.0",
+  "description": "Live Sunrise-Sunset solar ephemeris and Open-Meteo global elevation APIs for sunrise/sunset schedules, twilight windows, daylight comparisons, and solar site profiles over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/sunrise-sunset-solar-ephemeris-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/sunrise-sunset-solar-ephemeris-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/sunrise-sunset-solar-ephemeris-mcp/",
+  "bin": {
+    "sunrise-sunset-solar-ephemeris-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "solar",
+    "ephemeris",
+    "sunrise",
+    "sunset",
+    "twilight",
+    "daylight",
+    "elevation",
+    "cloudflare-workers"
+  ]
+}
